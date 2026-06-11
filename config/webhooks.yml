@@ -1,0 +1,13 @@
+company_a:
+  auth_type: bearer
+  accounts:
+    b_api_fm:
+      parser: json
+      content_type: application/json
+      validator: b_api_fm_validator
+      processor: b_api_fm_processor
+    b_api_mm:
+      parser: xml
+      content_type: application/xml
+      validator: b_api_mm_validator
+      processor: b_api_mm_processor
